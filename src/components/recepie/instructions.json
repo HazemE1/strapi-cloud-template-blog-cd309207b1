@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_recepie_instructions",
+  "info": {
+    "displayName": "instructions"
+  },
+  "options": {},
+  "attributes": {
+    "instruction": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "decimal"
+    }
+  },
+  "config": {}
+}

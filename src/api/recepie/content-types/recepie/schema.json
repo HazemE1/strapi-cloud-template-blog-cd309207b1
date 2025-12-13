@@ -1,0 +1,75 @@
+{
+  "kind": "collectionType",
+  "collectionName": "recepies",
+  "info": {
+    "singularName": "recepie",
+    "pluralName": "recepies",
+    "displayName": "Recepie"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "allergies": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::allergie.allergie",
+      "mappedBy": "recepies"
+    },
+    "cuisines": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::cuisine.cuisine",
+      "mappedBy": "recepies"
+    },
+    "description": {
+      "type": "text"
+    },
+    "duratio": {
+      "type": "integer"
+    },
+    "immage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "ingredients": {
+      "type": "component",
+      "component": "food.ingredients",
+      "repeatable": true
+    },
+    "instructions": {
+      "type": "component",
+      "component": "recepie.instructions",
+      "repeatable": true
+    },
+    "tags": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::tag.tag",
+      "inversedBy": "recepies"
+    },
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "breakfast",
+        "dessert",
+        "dinner",
+        "drink",
+        "lunch",
+        "other",
+        "side",
+        "snack"
+      ]
+    }
+  }
+}

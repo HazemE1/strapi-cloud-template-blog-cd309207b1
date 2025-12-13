@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cuisines",
+  "info": {
+    "singularName": "cuisine",
+    "pluralName": "cuisines",
+    "displayName": "cuisine"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "recepies": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::recepie.recepie",
+      "inversedBy": "cuisines"
+    }
+  }
+}

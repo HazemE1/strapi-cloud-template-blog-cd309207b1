@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ingredients",
+  "info": {
+    "singularName": "ingredient",
+    "pluralName": "ingredients",
+    "displayName": "Ingredient"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "baking",
+        "beverages",
+        "canned",
+        "condiments",
+        "dairy",
+        "frozen",
+        "grains",
+        "herbs",
+        "nuts_and_seeds",
+        "other",
+        "pantry",
+        "prepared",
+        "produce",
+        "proteins",
+        "seafood",
+        "snacks",
+        "spices",
+        "sweeteners",
+        "tools"
+      ]
+    }
+  }
+}
