@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_recepie_nutritions",
+  "info": {
+    "displayName": "nutrition"
+  },
+  "options": {},
+  "attributes": {
+    "calories": {
+      "type": "integer"
+    },
+    "carbohydrates": {
+      "type": "integer"
+    },
+    "fat": {
+      "type": "integer"
+    },
+    "fiber": {
+      "type": "integer"
+    },
+    "protein": {
+      "type": "integer"
+    },
+    "sugar": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}
